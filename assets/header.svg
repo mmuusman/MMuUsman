@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Mian Muhammad Usman, Full Stack Developer and AI Integrator">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070d1a"/>
+      <stop offset="1" stop-color="#0f1b2d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#3b82f6;#2dd4bf;#22d3ee" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#3b82f6">
+        <animate attributeName="stop-color" values="#3b82f6;#2dd4bf;#22d3ee;#3b82f6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="cyan">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity="0.07"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="400" rx="20"/></clipPath>
+    <clipPath id="t1">
+      <rect x="116" y="318" width="475.2" height="34">
+        <animate attributeName="width" dur="15s" repeatCount="indefinite" values="0;475.2;475.2;0;0" keyTimes="0;0.12;0.27;0.32;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="t2">
+      <rect x="116" y="318" width="0" height="34">
+        <animate attributeName="width" dur="15s" repeatCount="indefinite" values="0;0;554.4;554.4;0;0" keyTimes="0;0.333;0.453;0.603;0.653;1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="t3">
+      <rect x="116" y="318" width="0" height="34">
+        <animate attributeName="width" dur="15s" repeatCount="indefinite" values="0;0;514.8;514.8;0;0" keyTimes="0;0.667;0.787;0.937;0.987;1"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .glow { animation: pulse 7s ease-in-out infinite; }
+    .late { animation-delay: -3.5s; }
+    @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+    <circle class="glow" cx="1050" cy="40" r="320" fill="url(#cyan)"/>
+    <circle class="glow late" cx="120" cy="420" r="300" fill="url(#blue)"/>
+    <rect width="1200" height="4" fill="url(#accent)"/>
+  </g>
+
+  <text class="sans" x="72" y="90" font-size="18" font-weight="600" letter-spacing="5" fill="#2dd4bf">HELLO, I'M</text>
+  <text class="sans" x="72" y="160" font-size="60" font-weight="800" fill="#f8fafc" textLength="660" lengthAdjust="spacingAndGlyphs">Mian Muhammad Usman</text>
+  <text class="sans" x="72" y="212" font-size="30" font-weight="600" fill="url(#accent)">Full Stack Developer | AI Integrator</text>
+  <text class="sans" x="72" y="260" font-size="20" fill="#94a3b8">Web and mobile applications, connected to practical AI.</text>
+
+  <rect x="72" y="312" width="628" height="46" rx="10" fill="#020617" fill-opacity="0.7" stroke="#22d3ee" stroke-opacity="0.25"/>
+  <g class="mono" font-size="22" fill="#e2e8f0">
+    <text x="90" y="342" fill="#22d3ee">&gt;</text>
+    <text x="116" y="342" textLength="475.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#t1)">Building full-stack web applications</text>
+    <text x="116" y="342" textLength="554.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#t2)">Integrating LLM APIs and RAG into products</text>
+    <text x="116" y="342" textLength="514.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#t3)">Creating responsive web and mobile apps</text>
+  </g>
+  <rect x="591.2" y="322" width="3" height="26" fill="#22d3ee">
+    <animate attributeName="x" dur="15s" repeatCount="indefinite"
+      values="116;591.2;591.2;116;116;670.4;670.4;116;116;630.8;630.8;116;116"
+      keyTimes="0;0.12;0.27;0.32;0.333;0.453;0.603;0.653;0.667;0.787;0.937;0.987;1"/>
+    <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;0" calcMode="discrete"/>
+  </rect>
+
+  <rect x="800" y="72" width="328" height="270" rx="16" fill="#0b1220" fill-opacity="0.9" stroke="url(#accent)" stroke-opacity="0.6"/>
+  <circle cx="824" cy="98" r="5" fill="#f87171"/>
+  <circle cx="842" cy="98" r="5" fill="#fbbf24"/>
+  <circle cx="860" cy="98" r="5" fill="#34d399"/>
+  <text class="mono" x="1106" y="103" font-size="14" fill="#64748b" text-anchor="end">developer.ts</text>
+  <path d="M800 120H1128" stroke="#1e293b"/>
+  <g class="mono" font-size="17" fill="#cbd5e1">
+    <text x="824" y="156"><tspan fill="#60a5fa">const</tspan> developer = {</text>
+    <text x="844" y="186">role: <tspan fill="#2dd4bf">"Full Stack"</tspan>,</text>
+    <text x="844" y="216">plus: <tspan fill="#2dd4bf">"AI Integration"</tspan>,</text>
+    <text x="844" y="246">web: <tspan fill="#22d3ee">true</tspan>,</text>
+    <text x="844" y="276">mobile: <tspan fill="#22d3ee">true</tspan>,</text>
+    <text x="824" y="306">};</text>
+  </g>
+</svg>
