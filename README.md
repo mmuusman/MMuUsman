@@ -66,7 +66,7 @@ A 3D world written in Three.js, where you can follow a request through a system,
 
 ## What I work with
 
-| | |
+| Area | Technologies |
 | --- | --- |
 | **Frontend** | React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS |
 | **Backend** | Node.js, REST APIs, API integration, authentication |
@@ -77,7 +77,7 @@ A 3D world written in Three.js, where you can follow a request through a system,
 
 ## Experience
 
-| | |
+| Role | Dates |
 | --- | --- |
 | **Full Stack Development Intern**<br/>Ezitech Software House (Pvt.) Ltd. | September 2026 – November 2026 |
 | **Web Development Intern**<br/>APEXTEK Islamabad | July 2026 – September 2026 |
