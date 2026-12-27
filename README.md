@@ -46,7 +46,7 @@ A 3D world written in Three.js, where you can follow a request through a system,
       <h3>Frontend Portfolio</h3>
       <p>A responsive site written by hand in HTML, CSS and JavaScript, with a header that changes on scroll and section highlighting.</p>
       <p><sub>HTML5, CSS3, JavaScript, Figma</sub></p>
-      <p><a href="https://github.com/mmuusman/frontend-portfolio"><b>Source</b></a> &nbsp; <a href="https://mmuusman.github.io/portfolio/"><b>Live site</b></a></p>
+      <p><a href="https://github.com/mmuusman/frontend-portfolio"><b>Source</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/mmuusman/ai-labs-python"><img src="assets/project-ai-labs-python.jpg" width="100%" alt="An illustration of the AI lab notebooks inside a ringed 3D gate" /></a>
